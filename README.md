@@ -1,3 +1,5 @@
+<!-- readme-language: en-US -->
+
 # GoodHamburgerAPI
 
 [![Build Status](https://github.com/louresb/GoodHamburgerAPI/actions/workflows/build-and-test.yml/badge.svg)](https://github.com/louresb/GoodHamburgerAPI/actions/workflows/build-and-test.yml)
